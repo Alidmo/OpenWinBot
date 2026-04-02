@@ -1,0 +1,57 @@
+# ── Build output ──────────────────────────────────────────────────
+build/
+out/
+_deps/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+
+# ── Binaries & debug artifacts ────────────────────────────────────
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.obj
+*.o
+*.a
+*.so
+*.dll
+*.map
+
+# ── Crash dumps ───────────────────────────────────────────────────
+*.dmp
+*.mdmp
+*.hdmp
+core
+core.*
+
+# ── IDE & editor ──────────────────────────────────────────────────
+.vs/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Python ────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+
+# ── OS noise ──────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
